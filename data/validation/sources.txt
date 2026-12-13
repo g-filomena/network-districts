@@ -1,0 +1,6 @@
+New York/Chicago
+https://www.dnainfo.com/new-york/20150811/midtown/draw-where-you-think-your-neighborhood-borders-are-on-this-map/
+https://github.com/DNAinfoData/Draw-Your-Neighborhood
+
+Boston
+https://bostonography.com/2012/crowdsourced-neighborhood-boundaries-part-one-consensus/

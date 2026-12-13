@@ -10,8 +10,8 @@ Run in order; each reads what the previous one wrote to `data/`.
 
 | | |
 |---|---|
-| `01. Data Acquisition.ipynb` | Drive network and barriers from OpenStreetMap for Boston, New York and Chicago; streets crossing a barrier; a second network without them. |
-| `02. Community Detection.ipynb` | Regions from the dual and the primal graph, with and without barriers: Clauset-Newman-Moore, label propagation, Walktrap, Louvain. |
+| `01. Data Acquisition.ipynb` | Drive network and barriers from OpenStreetMap for Boston, New York and Chicago; streets crossing a barrier (`sep_barr`). |
+| `02. Community Detection.ipynb` | Regions from the dual and the primal graph, with and without the streets crossing a barrier: Clauset-Newman-Moore, label propagation, Walktrap, Louvain. |
 | `03. Validation against Drawn Neighbourhoods.ipynb` | Regions against the neighbourhoods residents drew, street segment by street segment: adjusted Rand index, homogeneity, completeness, V-measure, adjusted mutual information. |
 | `04. Regional Structure Across Cities.ipynb` | Regional measures (continuity, connectivity, depth, complexity) and route deviations for 380 cities, from OpenStreetMap only. |
 | `05. POI Clusters.ipynb` | Regions as clusters of amenities (HDBSCAN, agglomerative clustering). |

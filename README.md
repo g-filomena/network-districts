@@ -26,15 +26,24 @@ conda activate network-districts
 ## Data
 
 `data/` receives the layers 01 and 02 write, one set per city. They are not versioned: run 01
-and 02 to make them. `data/validation/` holds the drawn neighbourhoods, one layer per city, and
-Boston's consensus grid (GeoPackage, through Git LFS: run `git lfs pull` after cloning):
+and 02 to make them. `data/validation/` holds the drawn neighbourhoods, one layer per city
+(GeoPackage, through Git LFS: run `git lfs pull` after cloning):
 
-- **Boston**: Bostonography, crowdsourced neighbourhood boundaries (2012–2017),
-  <https://bostonography.com/2012/crowdsourced-neighborhood-boundaries-part-one-consensus/>.
 - **New York and Chicago**: DNAinfo, *Draw Your Neighborhood* (2015),
   <https://github.com/DNAinfoData/Draw-Your-Neighborhood>, distributed under GPL-3.0. The
   per-drawing GeoJSON files of that repository are merged into `NewYork_drawn_hoods.gpkg` and
   `Chicago_drawn_hoods.gpkg`; the originals are not kept here.
+- **Boston**: Bostonography, crowdsourced neighbourhood boundaries (2012–2017) and their
+  consensus grid,
+  <https://bostonography.com/2012/crowdsourced-neighborhood-boundaries-part-one-consensus/>.
+  These are **not distributed** here; ask their authors. Placed in `data/validation/` as
+  `Boston_drawn_hoods.gpkg` and `Boston_grid.gpkg`, they are used by 03, which otherwise scores
+  New York and Chicago only.
 
 `data/validation/sources.txt` lists the same sources. Scores and other outputs go to `output/`,
 which is not tracked.
+
+## Licence
+
+GPL-3.0-or-later (see `LICENSE`), as [cityImage](https://github.com/g-filomena/cityImage) and the
+DNAinfo drawings distributed in `data/validation/`.

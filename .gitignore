@@ -8,3 +8,5 @@
 /data/validation/Chicago/
 *.qgz
 /data/*.gpkg
+/data/validation/Boston_drawn_hoods.gpkg
+/data/validation/Boston_grid.gpkg
